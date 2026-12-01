@@ -79,8 +79,8 @@ def main() -> None:
         "",
         f"Cleaned file: {OUTPUT.relative_to(ROOT)}",
     ]
-    SUMMARY.write_text("\\n".join(summary), encoding="utf-8")
-    print("\\n".join(summary))
+    SUMMARY.write_text("\n".join(summary), encoding="utf-8")
+    print("\n".join(summary))
 
 if __name__ == "__main__":
     main()
