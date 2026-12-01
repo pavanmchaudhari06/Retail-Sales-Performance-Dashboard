@@ -36,6 +36,7 @@ This project focuses on analyzing multi-branch retail transactions to understand
 ```text
 Retail-Sales-Performance-Dashboard/
 ├── data/
+│   ├── indian_retail_sales_raw.csv
 │   └── README.md
 ├── excel/
 │   └── README.md
@@ -48,9 +49,10 @@ Retail-Sales-Performance-Dashboard/
 
 ## Data and Attribution
 
-The dashboard will be developed as an independently documented implementation. If a public dataset or an existing project is used as a reference, its original source and applicable license/attribution will be documented here. The original creator's Power BI report will not be presented as my own work.
+The source CSV has been added to `data/indian_retail_sales_raw.csv`. It contains approximately 16,117 transaction rows and 25 columns. The dataset is reused from the public reference repository below; the original creator and source are acknowledged. The Power BI report, data-cleaning workflow, measures, analysis, and documentation in this repository must be independently built and validated. The reference creator's PBIX is not being represented as my own work.
 
-**Reference project:** [Indian Retail Sales Dashboard by Anoop72](https://github.com/Anoop72/indian-retail-sales-dashboard)
+**Dataset and reference project:** [Indian Retail Sales Dashboard by Anoop72](https://github.com/Anoop72/indian-retail-sales-dashboard)  
+**Original dataset file:** [indian_retail_sales_raw.csv](https://github.com/Anoop72/indian-retail-sales-dashboard/blob/main/indian_retail_sales_raw.csv)
 
 ## Results
 
